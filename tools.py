@@ -22,7 +22,7 @@ def web_search(query: str) -> str:
             f"Title: {r['title']}\nURL: {r['url']}\nSnippet: {r['content'][:300]}\n"
         )
 
-        return "\n----\n".join(out)
+    return "\n----\n".join(out)
 
 
 # print(web_search.invoke("What is the current news of iran isa war?")) just to call cnad check function working file

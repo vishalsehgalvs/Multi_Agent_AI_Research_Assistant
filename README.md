@@ -17,6 +17,10 @@ Think of it like having a small team:
 
 All of this happens automatically, one step after another, with a live progress view so you can watch each agent work in real time.
 
+## Reality check (reviewed 2026-09-28)
+
+The search tool now returns up to five result snippets instead of stopping at the first one. More results give the reader a choice, but search order is not a reliability score. A webpage can be old, misleading, or contain instructions aimed at the AI. Treat pages as evidence to inspect, not commands to obey. Open the cited links and compare important claims with a second independent source before relying on a report. The critic's score is another model's opinion, not proof that the report is true. This project also sends searches and report text to external APIs, so avoid entering private data and check provider costs first.
+
 ---
 
 ## How It Works
